@@ -1,0 +1,1 @@
+{"id": "community.friends.holiday", "version": "1.0.1", "name": "Friends Holiday Episodes", "description": "Catalog of Friends Christmas and holiday episodes. Metadata only, no streams.", "resources": ["catalog", "meta"], "types": ["series"], "catalogs": [{"type": "series", "id": "friends-holiday", "name": "Friends Holiday Episodes"}], "idPrefixes": ["friends-holiday"]}
